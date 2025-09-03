@@ -1,0 +1,22 @@
+# Build directories
+cmake-build-*/
+build/
+out/
+bin/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Compiled
+*.class
+*.dll
+*.so
+*.dylib
+*.exe
+*.a
+*.lib
+*.obj
+*.o

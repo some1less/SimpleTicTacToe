@@ -1,0 +1,6 @@
+#ifndef UTP_PROJECT_LIBRARY_H
+#define UTP_PROJECT_LIBRARY_H
+
+void hello();
+
+#endif //UTP_PROJECT_LIBRARY_H
